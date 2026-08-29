@@ -122,4 +122,8 @@ public class Stage {
     public boolean isAttivo(){
         return stato == StatoStage.ATTIVO;
     }
+
+    public boolean haPostiDisponbili(int numeroIscritti) {
+        return numeroIscritti < numMaxPartecipanti;
+    }
 }

@@ -5,7 +5,7 @@ import java.util.List;
 
 public interface StageDao {
 
-    List<Stage> findStageDisponibili();
+    List<Stage> findStageAttivi();
 
     void saveStage(Stage stage);
 }
