@@ -71,6 +71,10 @@ public class FileStageDAO implements StageDao {
     }
 
     private int getNextId() {
+        File file = new File(FILE_PATH);
+        if (!file.exists()) {
+            return 1;
+        }
         int maxId = 0;
 
         try (BufferedReader reader = new BufferedReader(new FileReader(FILE_PATH))) {
