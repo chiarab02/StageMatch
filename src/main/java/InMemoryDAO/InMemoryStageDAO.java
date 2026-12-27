@@ -1,11 +1,11 @@
 package InMemoryDAO;
 
-import DAO.StageDao;
-import entity.Stage;
+import DAO.StageDAO;
+import model.Stage;
 import java.util.ArrayList;
 import java.util.List;
 
-public class InMemoryStageDAO implements StageDao {
+public class InMemoryStageDAO implements StageDAO {
     private final List<Stage> stageStorage = new ArrayList<>();
     private int nextId = 1;
 
@@ -28,6 +28,16 @@ public class InMemoryStageDAO implements StageDao {
         }
 
         return stageAttivi;
+    }
+
+    @Override
+    public Stage getStage(int id) {
+        for (Stage stage : stageStorage) {
+            if(stage.getId() == id) {
+                return stage;
+            }
+        }
+        return null;
     }
 
 }
