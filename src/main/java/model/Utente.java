@@ -1,7 +1,7 @@
 package model;
 
 public abstract class Utente {
-    private int id; // CAMBIAAAAAAAAAAAAAAAAAA
+    private int id;
     private String nome;
     private String cognome;
     private String email;
