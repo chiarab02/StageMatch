@@ -20,21 +20,6 @@ public class InMemoryIscrizioneDAO implements IscrizioneDAO  {
         iscrizioniStorage.add(iscrizione);
     }
 
-    /*@Override
-    public int countIscritti(int idStage){
-        int count = 0;
-        for (Iscrizione iscrizione : iscrizioniStorage) {
-            if(iscrizione.getStage().getId() == idStage){
-                count++;
-            }
-        }
-        return count;
-
-        /* OPPURE return (int) iscrizioniStorage.stream()
-        .filter(iscrizione -> iscrizione.getStage().getId() == idStage)
-        .count();
-    }*/
-
     @Override
     public Iscrizione getIscrizione(int idIscrizione) {
         for(Iscrizione i : iscrizioniStorage) {

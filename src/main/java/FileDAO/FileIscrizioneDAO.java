@@ -27,6 +27,12 @@ public class FileIscrizioneDAO implements IscrizioneDAO {
         this.stageDAO = stageDAO;
     }
 
+    public void inizializzaCache() {
+        if (!cacheCaricata) {
+            caricaCache();
+        }
+    }
+
     private void caricaCache() {
         List<Iscrizione> iscrizioniCaricate = new ArrayList<>();
 

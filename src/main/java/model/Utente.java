@@ -9,7 +9,7 @@ public abstract class Utente {
     private String numeroTelefono;
 
     //costruttore senza id
-    public Utente(String nome, String cognome, String email, String password, String numeroTelefono) {
+    protected Utente(String nome, String cognome, String email, String password, String numeroTelefono) {
         this.nome = nome;
         this.cognome = cognome;
         this.email = email;
@@ -18,7 +18,7 @@ public abstract class Utente {
     }
 
     //costruttore con id
-    public Utente(int id, String nome, String cognome, String email, String password, String numeroTelefono) {
+    protected Utente(int id, String nome, String cognome, String email, String password, String numeroTelefono) {
         this.id = id;
         this.nome = nome;
         this.cognome = cognome;

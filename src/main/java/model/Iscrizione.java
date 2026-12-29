@@ -8,8 +8,8 @@ public class Iscrizione {
 
     private int id;
     private LocalDate dataRichiesta;
-    private Ballerino ballerino;
-    private Stage stage;
+    private Ballerino ballerino; //CAMBIA IDBALLERINO E ??NOME?? E ??LIVELLO??
+    private Stage stage; //CAMBIA CON IDSTAGE
     private StatoIscrizione stato;
 
     public Iscrizione(LocalDate dataRichiesta, Ballerino ballerino, Stage stage) {

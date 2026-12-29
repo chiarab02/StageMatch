@@ -1,6 +1,6 @@
 package enumerations;
 
-public enum PercistenceType {
+public enum PersistenceType {
     IN_MEMORY,
     FILE
 }
